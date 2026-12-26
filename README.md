@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Ahmed Rade, IT Operations Analyst and NOC Analyst, Ajman, UAE">
+  <a href="https://github.com/Ahmed-Rade"><img src="assets/banner.png" width="100%" alt="Ahmed Rade, IT Operations Analyst and NOC Analyst, Ajman, UAE"></a>
 </p>
 
 <p align="center">
@@ -87,9 +87,9 @@ My experience, skills and projects.
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Rade&show_icons=true&hide_rank=true&hide_border=true&bg_color=0b1023&title_color=5eead4&text_color=cbd5e1&icon_color=8b5cf6" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Rade&layout=compact&hide_border=true&bg_color=0b1023&title_color=5eead4&text_color=cbd5e1" alt="Most used languages">
+  <a href="https://github.com/Ahmed-Rade"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Rade&show_icons=true&hide_rank=true&hide_border=true&bg_color=0b1023&title_color=5eead4&text_color=cbd5e1&icon_color=8b5cf6" alt="GitHub stats"></a>
+  <a href="https://github.com/Ahmed-Rade"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Rade&layout=compact&hide_border=true&bg_color=0b1023&title_color=5eead4&text_color=cbd5e1" alt="Most used languages"></a>
 </p>
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Ahmed-Rade&hide_border=true&background=0b1023&ring=8b5cf6&fire=2dd4bf&currStreakLabel=5eead4&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="Contribution streak">
+  <a href="https://github.com/Ahmed-Rade"><img height="165" src="https://streak-stats.demolab.com?user=Ahmed-Rade&hide_border=true&background=0b1023&ring=8b5cf6&fire=2dd4bf&currStreakLabel=5eead4&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="Contribution streak"></a>
 </p>
