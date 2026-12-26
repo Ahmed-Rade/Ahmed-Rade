@@ -71,11 +71,11 @@ My experience, skills and projects.
 
 **Operations**
 
-![OpManager](https://img.shields.io/badge/OpManager-0f766e?style=flat-square) ![Site24x7](https://img.shields.io/badge/Site24x7-0f766e?style=flat-square) ![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-0f766e?style=flat-square) ![Incident management](https://img.shields.io/badge/Incident_management-0f766e?style=flat-square)
+[![OpManager](https://img.shields.io/badge/OpManager-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![Site24x7](https://img.shields.io/badge/Site24x7-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![Incident management](https://img.shields.io/badge/Incident_management-0f766e?style=flat-square)](https://github.com/Ahmed-Rade)
 
 **Building**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-6d28d9?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-6d28d9?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square&logo=git&logoColor=white)
+[![JavaScript](https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white)](https://github.com/Ahmed-Rade) [![HTML](https://img.shields.io/badge/HTML-6d28d9?style=flat-square&logo=html5&logoColor=white)](https://github.com/Ahmed-Rade) [![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square&logo=python&logoColor=white)](https://github.com/Ahmed-Rade) [![Java](https://img.shields.io/badge/Java-6d28d9?style=flat-square)](https://github.com/Ahmed-Rade) [![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square&logo=linux&logoColor=white)](https://github.com/Ahmed-Rade) [![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square&logo=git&logoColor=white)](https://github.com/Ahmed-Rade)
 
 **Training (not certifications):** ITIL, CCNA, Network+
 
