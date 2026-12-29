@@ -1,102 +1,60 @@
 <p align="center">
-  <a href="https://github.com/Ahmed-Rade"><img src="assets/banner.png" width="100%" alt="Ahmed Rade, IT Operations Analyst and NOC Analyst, Ajman, UAE"></a>
+  <img src="assets/banner-animated.svg" width="100%" alt="Ahmed Rade — IT Operations & NOC Analyst, Ajman, UAE"/>
 </p>
 
 <p align="center">
-  <a href="https://ahmed-rade.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://ahmed-rade.github.io/wallora/"><img src="https://img.shields.io/badge/Wallora-6d28d9?style=for-the-badge" alt="Wallora"></a>
-  <a href="https://www.linkedin.com/in/ahmed-rade-aab7a3298/"><img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FB923C&center=true&vCenter=true&width=720&lines=Monitoring+networks+24%2F7;Building+Wallora+%C2%B7+Orbit+%C2%B7+Vaylo;English+%2B+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9;Shipping+to+Google+Play" alt="Typing animation"/></a>
 </p>
-
-**Ahmed Rade** — IT Operations & NOC Analyst based in Ajman, UAE. I keep networks monitored 24/7 and build apps people can use, in English and Arabic. I test and shape every result.
-
-<p dir="rtl" align="right">أراقب الشبكات على مدار الساعة، وأبني أدوات يستخدمها الناس.</p>
-
-## Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Wallora](https://ahmed-rade.github.io/wallora/)
-Generative wallpapers at your screen’s exact size. 35 engines, 131 photos, 103 Surprise recipes, English and Arabic, works offline. Pre-release 0.9.0.
-
-`JavaScript` `Canvas` `PWA` `Android`
-
-**Status:** Pre-release 0.9.0 — web live, Android APK in Releases. Google Play planned.
-
-<p align="center"><img src="https://github.com/Ahmed-Rade/wallora/raw/main/assets/images/icon-512.png" width="72" alt="Wallora icon"> <img src="https://github.com/Ahmed-Rade/wallora/raw/main/assets/images/readme-web.png" width="320" alt="Wallora screenshot"></p>
-
-[Open](https://ahmed-rade.github.io/wallora/) | [Code](https://github.com/Ahmed-Rade/wallora) | [Pre-release 0.9.0 APK](https://github.com/Ahmed-Rade/wallora/releases/tag/v0.9.0-pre)
-
-</td>
-<td width="50%" valign="top">
-
-### Orbit
-All-in-one Android app: Today, Clock, Notes, Calendar, Tasks, Weather and Currency. Pre-release 0.9.0.
-
-`Java` `Android`
-
-**Status:** Pre-release 0.9.0.
-
-<p align="center"><img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/today.jpg" width="110" alt="Orbit Today"> <img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/tools.jpg" width="110" alt="Orbit Tools"> <img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/settings.jpg" width="110" alt="Orbit Settings"></p>
-
-[Code](https://github.com/Ahmed-Rade/orbit) | [Screenshots](https://github.com/Ahmed-Rade/orbit/tree/main/docs/screenshots) | [Pre-release 0.9.0 APK](https://github.com/Ahmed-Rade/orbit/releases/tag/v0.9.0-pre)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [Command Center](https://ahmed-rade.github.io/command-center/)
-Browser start page: search, links, tasks, notes and prayer times. English and Arabic.
-
-`HTML` `CSS` `JavaScript`
-
-**Status:** live.
-
-[Open](https://ahmed-rade.github.io/command-center/) | [Code](https://github.com/Ahmed-Rade/command-center)
-
-</td>
-<td valign="top">
-
-### [Portfolio](https://ahmed-rade.github.io/portfolio/)
-My experience, skills and projects.
-
-`HTML` `CSS` `JavaScript`
-
-**Status:** live.
-
-[Open](https://ahmed-rade.github.io/portfolio/) | [Code](https://github.com/Ahmed-Rade/portfolio)
-
-</td>
-</tr>
-</table>
-
-## Tools
-
-**Operations**
-
-[![OpManager](https://img.shields.io/badge/OpManager-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![Site24x7](https://img.shields.io/badge/Site24x7-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-0f766e?style=flat-square)](https://github.com/Ahmed-Rade) [![Incident management](https://img.shields.io/badge/Incident_management-0f766e?style=flat-square)](https://github.com/Ahmed-Rade)
-
-**Building**
-
-[![JavaScript](https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white)](https://github.com/Ahmed-Rade) [![HTML](https://img.shields.io/badge/HTML-6d28d9?style=flat-square&logo=html5&logoColor=white)](https://github.com/Ahmed-Rade) [![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square&logo=python&logoColor=white)](https://github.com/Ahmed-Rade) [![Java](https://img.shields.io/badge/Java-6d28d9?style=flat-square)](https://github.com/Ahmed-Rade) [![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square&logo=linux&logoColor=white)](https://github.com/Ahmed-Rade) [![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square&logo=git&logoColor=white)](https://github.com/Ahmed-Rade)
-
-**Professional training:** ITIL, CCNA, Network+
-
-## Current focus
-
-- Improving Wallora and preparing it for Google Play
-- Building Orbit
-
-## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/Ahmed-Rade"><img src="assets/stats.svg" width="640" alt="GitHub activity: contributions, public repositories and top languages"></a>
+  <a href="https://ahmed-rade.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-2b1b4d?style=for-the-badge&logo=googlechrome&logoColor=fdba74" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ahmed-rade-aab7a3298/"><img src="https://img.shields.io/badge/LinkedIn-0b1026?style=for-the-badge&logo=linkedin&logoColor=f9a8d4" alt="LinkedIn"/></a>
+  <a href="mailto:ahmedrade.dev@gmail.com"><img src="https://img.shields.io/badge/ahmedrade.dev%40gmail.com-7c2d5e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-## Contact / Support
+## 🚀 Projects
 
-Ahmed Rade — for development or support inquiries: [ahmedrade.dev@gmail.com](mailto:ahmedrade.dev@gmail.com)
+| Project | What it is | |
+|---|---|---|
+| 🌅 **[Wallora](https://github.com/Ahmed-Rade/wallora)** | Wallpaper generator — 35 engines, 131 photos, EN/AR, web + Android | [Live](https://ahmed-rade.github.io/wallora/) · Pre-release 0.9.0 |
+| 🪐 **[Orbit](https://github.com/Ahmed-Rade/orbit)** | All-in-one Android app — Today, Clock, Notes, Calendar, Tasks, Weather, Currency | Pre-release 0.9.0 |
+| 📞 **Vaylo** | 3-in-1 Phone · Messages · Contacts, no ads, EN/AR | In development |
+| 🎛️ **[Command Center](https://github.com/Ahmed-Rade/command-center)** | Browser start page — search, links, tasks, notes, prayer times | [Live](https://ahmed-rade.github.io/command-center/) |
+| 💼 **[Portfolio](https://github.com/Ahmed-Rade/portfolio)** | Experience, skills and projects, EN/AR | [Live](https://ahmed-rade.github.io/portfolio/) |
 
+## 🎯 Current focus
+
+> Shipping **Orbit**, **Wallora** and **Vaylo** to Google Play — 1.0 is saved for launch.
+
+## 🛠️ Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css,androidstudio,git,github,linux,firebase&theme=dark" alt="Tools"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpManager-2b1b4d?style=flat-square&logoColor=fdba74" alt="OpManager"/>
+  <img src="https://img.shields.io/badge/Site24x7-7c2d5e?style=flat-square" alt="Site24x7"/>
+  <img src="https://img.shields.io/badge/BMC_Remedy-f97316?style=flat-square" alt="BMC Remedy"/>
+  <img src="https://img.shields.io/badge/Incident_Management-ec4899?style=flat-square" alt="Incident Management"/>
+</p>
+
+## 📈 GitHub activity
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats" width="640"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Rade&bg_color=0b1026&color=fdba74&line=ec4899&point=f97316&area=true&area_color=7c2d5e&hide_border=true" alt="Contribution activity graph" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ahmed-Rade/Ahmed-Rade/output/github-snake.svg" alt="Contribution snake" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ahmed-Rade&hide_border=true&background=0B1026&ring=F97316&fire=EC4899&currStreakLabel=FB923C&sideLabels=E9D5FF&dates=A78BFA" alt="GitHub streak"/>
+</p>
+
+<p align="center"><sub>Ahmed Rade · Ajman, UAE · English / العربية</sub></p>
