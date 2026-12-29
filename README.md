@@ -95,3 +95,8 @@ My experience, skills and projects.
 <p align="center">
   <a href="https://github.com/Ahmed-Rade"><img src="assets/stats.svg" width="640" alt="GitHub activity: contributions, public repositories and top languages"></a>
 </p>
+
+## Contact / Support
+
+Ahmed Rade — for development or support inquiries: [ahmedrade.dev@gmail.com](mailto:ahmedrade.dev@gmail.com)
+
