@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/ahmed-rade-aab7a3298/"><img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-I keep networks monitored 24/7 and build things people can use. I build with AI assistance, then test and shape the result.
+I keep networks monitored 24/7 and build things people can use. I test and shape every result.
 
 <p dir="rtl" align="right">أراقب الشبكات على مدار الساعة، وأبني أدوات يستخدمها الناس.</p>
 
@@ -19,7 +19,7 @@ I keep networks monitored 24/7 and build things people can use. I build with AI 
 <td width="50%" valign="top">
 
 ### [Wallora](https://ahmed-rade.github.io/wallora/)
-Generative wallpapers at your screen’s exact size. 25 engines, English and Arabic, works offline.
+Generative wallpapers at your screen’s exact size. 35 engines, 131 photos, 103 Surprise recipes, English and Arabic, works offline. Pre-release 0.9.0.
 
 `JavaScript` `Canvas` `PWA` `Android`
 
@@ -31,11 +31,11 @@ Generative wallpapers at your screen’s exact size. 25 engines, English and Ara
 <td width="50%" valign="top">
 
 ### Orbit
-Personal all-in-one Android app.
+All-in-one Android app: Today, Clock, Notes, Calendar, Tasks, Weather and Currency. Pre-release 0.9.0.
 
 `Java` `Android`
 
-**Status:** in development. Code not public.
+**Status:** pre-release 0.9.0. [Code](https://github.com/Ahmed-Rade/orbit)
 
 </td>
 </tr>
