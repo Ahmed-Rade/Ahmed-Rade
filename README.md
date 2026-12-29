@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/ahmed-rade-aab7a3298/"><img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-I keep networks monitored 24/7 and build things people can use. I test and shape every result.
+**Ahmed Rade** — IT Operations & NOC Analyst based in Ajman, UAE. I keep networks monitored 24/7 and build apps people can use, in English and Arabic. I test and shape every result.
 
 <p dir="rtl" align="right">أراقب الشبكات على مدار الساعة، وأبني أدوات يستخدمها الناس.</p>
 
@@ -23,9 +23,11 @@ Generative wallpapers at your screen’s exact size. 35 engines, 131 photos, 103
 
 `JavaScript` `Canvas` `PWA` `Android`
 
-**Status:** web live. Android build in source; Google Play planned.
+**Status:** Pre-release 0.9.0 — web live, Android APK in Releases. Google Play planned.
 
-[Open](https://ahmed-rade.github.io/wallora/) | [Code](https://github.com/Ahmed-Rade/wallora)
+<p align="center"><img src="https://github.com/Ahmed-Rade/wallora/raw/main/assets/images/icon-512.png" width="72" alt="Wallora icon"> <img src="https://github.com/Ahmed-Rade/wallora/raw/main/assets/images/readme-web.png" width="320" alt="Wallora screenshot"></p>
+
+[Open](https://ahmed-rade.github.io/wallora/) | [Code](https://github.com/Ahmed-Rade/wallora) | [Pre-release 0.9.0 APK](https://github.com/Ahmed-Rade/wallora/releases/tag/v0.9.0-pre)
 
 </td>
 <td width="50%" valign="top">
@@ -35,7 +37,11 @@ All-in-one Android app: Today, Clock, Notes, Calendar, Tasks, Weather and Curren
 
 `Java` `Android`
 
-**Status:** pre-release 0.9.0. [Code](https://github.com/Ahmed-Rade/orbit)
+**Status:** Pre-release 0.9.0.
+
+<p align="center"><img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/today.jpg" width="110" alt="Orbit Today"> <img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/tools.jpg" width="110" alt="Orbit Tools"> <img src="https://github.com/Ahmed-Rade/orbit/raw/main/docs/screenshots/settings.jpg" width="110" alt="Orbit Settings"></p>
+
+[Code](https://github.com/Ahmed-Rade/orbit) | [Screenshots](https://github.com/Ahmed-Rade/orbit/tree/main/docs/screenshots) | [Pre-release 0.9.0 APK](https://github.com/Ahmed-Rade/orbit/releases/tag/v0.9.0-pre)
 
 </td>
 </tr>
