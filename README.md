@@ -83,7 +83,7 @@ My experience, skills and projects.
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white)](https://github.com/Ahmed-Rade) [![HTML](https://img.shields.io/badge/HTML-6d28d9?style=flat-square&logo=html5&logoColor=white)](https://github.com/Ahmed-Rade) [![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square&logo=python&logoColor=white)](https://github.com/Ahmed-Rade) [![Java](https://img.shields.io/badge/Java-6d28d9?style=flat-square)](https://github.com/Ahmed-Rade) [![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square&logo=linux&logoColor=white)](https://github.com/Ahmed-Rade) [![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square&logo=git&logoColor=white)](https://github.com/Ahmed-Rade)
 
-**Training (not certifications):** ITIL, CCNA, Network+
+**Professional training:** ITIL, CCNA, Network+
 
 ## Current focus
 
