@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-animated.svg" width="100%" alt="Ahmed Rade — IT Operations & NOC Analyst, Ajman, UAE"/>
+  <img src="assets/banner-animated.svg" width="100%" alt="Ahmed Radi — IT Operations & NOC Analyst, Ajman, UAE"/>
 </p>
 
 <p align="center">
@@ -57,4 +57,4 @@
   <img src="https://streak-stats.demolab.com?user=Ahmed-Rade&hide_border=true&background=0B1026&ring=F97316&fire=EC4899&currStreakLabel=FB923C&sideLabels=E9D5FF&dates=A78BFA" alt="GitHub streak"/>
 </p>
 
-<p align="center"><sub>Ahmed Rade · Ajman, UAE · English / العربية</sub></p>
+<p align="center"><sub>Ahmed Radi · Ajman, UAE · English / العربية</sub></p>
