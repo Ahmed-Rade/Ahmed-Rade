@@ -2,9 +2,6 @@
   <img src="assets/banner-animated.svg" width="100%" alt="Ahmed Radi — IT Operations & NOC Analyst, Ajman, UAE"/>
 </p>
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FB923C&center=true&vCenter=true&width=720&lines=Monitoring+networks+24%2F7;Building+Wallora+%C2%B7+Orbit+%C2%B7+Vaylo;English+%2B+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9;Shipping+to+Google+Play" alt="Typing animation"/></a>
-</p>
 
 <p align="center">
   <a href="https://ahmed-rade.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-2b1b4d?style=for-the-badge&logo=googlechrome&logoColor=fdba74" alt="Portfolio"/></a>
@@ -16,8 +13,8 @@
 
 | Project | What it is | |
 |---|---|---|
-| 🌅 **[Wallora](https://github.com/Ahmed-Rade/wallora)** | Wallpaper generator — 35 engines, 131 photos, EN/AR, web + Android | [Live](https://ahmed-rade.github.io/wallora/) · Pre-release 0.9.0 |
-| 🪐 **[Orbit](https://github.com/Ahmed-Rade/orbit)** | All-in-one Android app — Today, Clock, Notes, Calendar, Tasks, Weather, Currency | Pre-release 0.9.0 |
+| 🌅 **[Wallora](https://github.com/Ahmed-Rade/wallora)** | Wallpaper generator — 35 engines, 131 photos, EN/AR, web + Android | [Live](https://ahmed-rade.github.io/wallora/) · Pre-release |
+| 🪐 **[Orbit](https://github.com/Ahmed-Rade/orbit)** | All-in-one Android app — Today, Clock, Notes, Calendar, Tasks, Weather, Currency | Pre-release |
 | 📞 **Vaylo** | 3-in-1 Phone · Messages · Contacts, no ads, EN/AR | In development |
 | 🎛️ **[Command Center](https://github.com/Ahmed-Rade/command-center)** | Browser start page — search, links, tasks, notes, prayer times | [Live](https://ahmed-rade.github.io/command-center/) |
 | 💼 **[Portfolio](https://github.com/Ahmed-Rade/portfolio)** | Experience, skills and projects, EN/AR | [Live](https://ahmed-rade.github.io/portfolio/) |
@@ -45,16 +42,7 @@
   <img src="assets/stats.svg" alt="GitHub stats" width="640"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Rade&bg_color=0b1026&color=fdba74&line=ec4899&point=f97316&area=true&area_color=7c2d5e&hide_border=true" alt="Contribution activity graph" width="100%"/>
-</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ahmed-Rade/Ahmed-Rade/output/github-snake.svg" alt="Contribution snake" width="100%"/>
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ahmed-Rade&hide_border=true&background=0B1026&ring=F97316&fire=EC4899&currStreakLabel=FB923C&sideLabels=E9D5FF&dates=A78BFA" alt="GitHub streak"/>
-</p>
 
 <p align="center"><sub>Ahmed Radi · Ajman, UAE · English / العربية</sub></p>
